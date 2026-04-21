@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="sk">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>T-Mont | Elektroinštalácie, vykurovanie, chladenie</title>
+        <link rel="stylesheet" href="style.css">
+        <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='20' fill='%231a2a3a'/%3E%3Ctext x='50' y='68' font-size='52' text-anchor='middle' fill='%23e74c3c' font-family='Arial, sans-serif' font-weight='bold'%3ET%3C/text%3E%3C/svg%3E">
+    </head>
+<body>
+    <!-- COOKIE BANNER -->
+<div id="cookieBanner" class="cookie-banner">
+    <div class="cookie-content">
+        <p>🍪 Táto webová stránka používa iba nevyhnutné cookies na zabezpečenie základnej funkčnosti. Viac informácií nájdete v <a href="cookies.html">Cookie pravidlách</a> a <a href="gdpr.html">Ochrane údajov</a>.</p>
+        <button id="acceptCookies" class="cookie-btn">Rozumiem</button>
+    </div>
+</div>
+
+<!-- DRAWER MENÜ -->
+<div class="drawer" id="drawer">
+    <div class="drawer-header">
+        <div class="drawer-logo">T-<span>MONT</span></div>
+        <button class="drawer-close" id="closeDrawer">✕</button>
+    </div>
+    <nav class="drawer-nav">
+        <a href="#home" class="drawer-link" data-link="home">
+            <span class="drawer-icon">🏠</span> Domov
+        </a>
+        <a href="#sluzby" class="drawer-link" data-link="sluzby">
+            <span class="drawer-icon">🔧</span> Služby
+        </a>
+        <a href="#onas" class="drawer-link" data-link="onas">
+            <span class="drawer-icon">👨‍👩‍👧‍👦</span> O nás
+        </a>
+        <a href="#partneri" class="drawer-link" data-link="partneri">
+            <span class="drawer-icon">🤝</span> Partneri
+        </a>
+        <a href="#kontakt" class="drawer-link" data-link="kontakt">
+            <span class="drawer-icon">📞</span> Kontakt
+        </a>
+    </nav>
+    <div class="drawer-footer">
+        <p><img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' fill='%238ba0ae' viewBox='0 0 24 24' width='18' height='18'%3E%3Cpath d='M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z'/%3E%3C/svg%3E" alt="" class="icon-small"> <a href="tel:+421948424200" style="color: #8ba0ae; text-decoration: none;">+421 948 424 200</a></p>
+        <p><img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' fill='%238ba0ae' viewBox='0 0 24 24' width='18' height='18'%3E%3Cpath d='M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z'/%3E%3C/svg%3E" alt="" class="icon-small"> <a href="mailto:t-mont@t-mont.eu" style="color: #8ba0ae; text-decoration: none;">t-mont@t-mont.eu</a></p>
+        <p><img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' fill='%238ba0ae' viewBox='0 0 24 24' width='18' height='18'%3E%3Cpath d='M22 12c0-5.52-4.48-10-10-10S2 6.48 2 12c0 4.84 3.44 8.87 8 9.8V15H8v-3h2V9.5C10 7.57 11.57 6 13.5 6H16v3h-2c-.55 0-1 .45-1 1v2h3v3h-3v6.95c5.05-.5 9-4.76 9-9.95z'/%3E%3C/svg%3E" alt="" class="icon-small"> <a href="https://www.facebook.com/people/T-monteu-In%C5%A1tal%C3%A1cie-syst%C3%A9my-rie%C5%A1enia-pre-Va%C5%A1e-b%C3%BDvanie/100062920554248/" target="_blank" style="color: #8ba0ae; text-decoration: none;">Facebook</a></p>
+    </div>
+</div>
+
+<div class="overlay" id="overlay"></div>
+
+<!-- HEADER -->
+<!-- HEADER -->
+<header class="header">
+    <div class="container">
+        <button class="menu-btn" id="openDrawer">☰</button>
+        <a href="#home" class="logo">
+            <img src="images/logo.png" alt="T-MONT" class="logo-img">
+          
+        </a>
+        <a href="https://maps.app.goo.gl/5sZdNhQmzYBexqWbA" target="_blank" class="gps-btn">
+            <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' fill='%23e74c3c' viewBox='0 0 24 24' width='22' height='22'%3E%3Cpath d='M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z'/%3E%3C/svg%3E" alt="Mapa">
+        </a>
+    </div>
+</header>
+
+<!-- HERO -->
+<section id="home" class="hero">
+    <h1>Elektroinštalácie, vykurovanie,<br>chladenie a rekuperácie</h1>
+    <p>Profesionálne služby pre vašu domácnosť alebo firmu</p>
+</section>
+
+<!-- SLUŽBY -->
+<section id="sluzby" class="services">
+    <h2 class="section-title">Naše služby</h2>
+    <div class="services-grid">
+        <div class="service-card">
+            <a href="elektroinstalacie.html" class="service-link">
+                <div class="service-icon">🔌</div>
+                <h3>Elektroinštalácie</h3>
+                <p>NN rozvody, EZS, kamerové systémy, regulačná technika</p>
+                <span class="service-more">Zistiť viac →</span>
+            </a>
+        </div>
+        <div class="service-card">
+            <a href="vykurovanie.html" class="service-link">
+                <div class="service-icon">🔥</div>
+                <h3>Vykurovanie</h3>
+                <p>Radiátorové, podlahové, zónová regulácia, strojovne</p>
+                <span class="service-more">Zistiť viac →</span>
+            </a>
+        </div>
+        <div class="service-card">
+            <a href="chladenie.html" class="service-link">
+                <div class="service-icon">❄️</div>
+                <h3>Chladenie a rekuperácie</h3>
+                <p>Klimatizácie, tepelné čerpadlá, rekuperácia</p>
+                <span class="service-more">Zistiť viac →</span>
+            </a>
+        </div>
+        <div class="service-card">
+            <a href="servis.html" class="service-link">
+                <div class="service-icon">🛠️</div>
+                <h3>Servis</h3>
+                <p>Montáž, servisné prehliadky, záručný a pozáručný servis</p>
+                <span class="service-more">Zistiť viac →</span>
+            </a>
+        </div>
+    </div>
+</section>
+
+<!-- O NÁS (beleépítve a Naša cesta idővonallal) -->
+<section id="onas" class="about">
+    <div class="container">
+        <h2 class="section-title">O nás</h2>
+        <div class="about-content">
+            <div class="about-text">
+                <h3>Ako sme začínali</h3>
+                <p>Sme malá rodinná firma, ktorej meno sa nesie na kvalite vykonanej práce a množstve spokojných zákazníkov. Firma začala vznikať v roku 2010 ako živnosť (v tej dobe už s päťročnými skúsenosťami nadobudnutými pôsobením vo firme, ktorá sa zaoberala stavebnou činnosťou a technickým zabezpečením stavieb).</p>
+                <p>Po dobu ďalších 2 rokov pôsobiacich v oblasti stavebníctva, nadobudnutí nových skúseností a absolvovaní niekoľkých školení a prednášok som sa rozhodol v roku 2012 uskutočniť nutnú zmenu vo forme podnikania a zakladám s.r.o.</p>
+                
+                <h3>Hlavný cieľ</h3>
+                <p>Hlavným predmetom našej činnosti je komplexné technické zabezpečenie budov TZB. Zameriavame sa komplexne najmä na profesie:</p>
+                
+                <div class="about-stats">
+                    <div class="stat-item">
+                        <span class="stat-number">15+</span>
+                        <span class="stat-label">rokov skúseností</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">500+</span>
+                        <span class="stat-label">spokojných zákazníkov</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">24/7</span>
+                        <span class="stat-label">servis</span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="about-right">
+                <div class="about-card">
+                    <div class="card-icon">⭐</div>
+                    <div class="card-content">
+                        <h4>Kvalita</h4>
+                        <p>Práca na vysokej úrovni, spoľahlivosť a precíznosť</p>
+                    </div>
+                </div>
+                <div class="about-card">
+                    <div class="card-icon">👨‍👩‍👧‍👦</div>
+                    <div class="card-content">
+                        <h4>Rodinná firma</h4>
+                        <p>Osobný prístup a úprimné jednanie s každým zákazníkom</p>
+                    </div>
+                </div>
+                <div class="about-card">
+                    <div class="card-icon">🔧</div>
+                    <div class="card-content">
+                        <h4>Komplexné služby</h4>
+                        <p>Všetko pod jednou strechou</p>
+                    </div>
+                </div>
+                <div class="about-card">
+                    <div class="card-icon">🎓</div>
+                    <div class="card-content">
+                        <h4>Školenia a prednášky</h4>
+                        <p>Neustále vzdelávanie a moderné postupy</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Naša cesta - idővonal az O nás részen belül -->
+        <div class="about-timeline">
+            <h4 class="timeline-title">📅 Naša cesta</h4>
+            <div class="timeline-vertical">
+                <div class="timeline-vertical-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-year">2010</div>
+                        <div class="timeline-text">Založenie živnosti – prvé kroky v odbore</div>
+                    </div>
+                </div>
+                <div class="timeline-vertical-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-year">2012</div>
+                        <div class="timeline-text">Založenie s.r.o. – profesionálny rast</div>
+                    </div>
+                </div>
+                <div class="timeline-vertical-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-year">2015</div>
+                        <div class="timeline-text">Rozšírenie o chladenie a rekuperácie</div>
+                    </div>
+                </div>
+                <div class="timeline-vertical-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-year">2025</div>
+                        <div class="timeline-text">13+ partnerov a stovky spokojných zákazníkov</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- PARTNEREINK -->
+<section id="partneri" class="services">
+    <h2 class="section-title">Naši partneri a značky</h2>
+    <div class="partners-grid">
+        <div class="partner-card"><img src="images/Toshiba2.png" alt="Toshiba"></div>
+        <div class="partner-card"><img src="images/jab2.png" alt="Jablotron"></div>
+        <div class="partner-card"><img src="images/samsung3.png" alt="Samsung"></div>
+        <div class="partner-card"><img src="images/Mitsubishi2.png" alt="Mitsubishi Electric"></div>
+        <div class="partner-card"><img src="images/honey2.png" alt="Honeywell"></div>
+        <div class="partner-card"><img src="images/hikvi2.png" alt="Hikvision"></div>
+        <div class="partner-card"><img src="images/daikin2.png" alt="Daikin"></div>
+        <div class="partner-card"><img src="images/herz2.png" alt="Herz"></div>
+        <div class="partner-card"><img src="images/buderus2.png" alt="Buderus"></div>
+        <div class="partner-card"><img src="images/Grundfos2.png" alt="Grundfos"></div>
+        <div class="partner-card"><img src="images/shut2.png" alt="Schutz Energy Systems"></div>
+        <div class="partner-card"><img src="images/rehau2.png" alt="Rehau"></div>
+        <div class="partner-card"><img src="images/dahua2.png" alt="Alhua"></div>
+    </div>
+</section>
+
+<!-- KONTAKT -->
+<section id="kontakt" class="contact">
+    <h2 class="section-title">Kontaktujte nás</h2>
+    <div class="contact-grid">
+        <div>
+            <h3>T-MONT</h3>
+            <p><img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' fill='%232c3e50' viewBox='0 0 24 24' width='20' height='20'%3E%3Cpath d='M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z'/%3E%3C/svg%3E" alt="" class="contact-icon"> <a href="tel:+421948424200" style="color: #2c3e50; text-decoration: none;">+421 948 424 200</a></p>
+            <p><img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' fill='%232c3e50' viewBox='0 0 24 24' width='20' height='20'%3E%3Cpath d='M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z'/%3E%3C/svg%3E" alt="" class="contact-icon"> <a href="mailto:t-mont@t-mont.eu" style="color: #2c3e50; text-decoration: none;">t-mont@t-mont.eu</a></p>
+            <p><img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' fill='%232c3e50' viewBox='0 0 24 24' width='20' height='20'%3E%3Cpath d='M22 12c0-5.52-4.48-10-10-10S2 6.48 2 12c0 4.84 3.44 8.87 8 9.8V15H8v-3h2V9.5C10 7.57 11.57 6 13.5 6H16v3h-2c-.55 0-1 .45-1 1v2h3v3h-3v6.95c5.05-.5 9-4.76 9-9.95z'/%3E%3C/svg%3E" alt="" class="contact-icon"> <a href="https://www.facebook.com/people/T-monteu-In%C5%A1tal%C3%A1cie-syst%C3%A9my-rie%C5%A1enia-pre-Va%C5%A1e-b%C3%BDvanie/100062920554248/" target="_blank" style="color: #2c3e50; text-decoration: none;">Facebook</a></p>
+            <p><img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' fill='%232c3e50' viewBox='0 0 24 24' width='20' height='20'%3E%3Cpath d='M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z'/%3E%3C/svg%3E" alt="" class="contact-icon"> Slovensko</p>
+        </div>
+        <form class="contact-form" id="contactForm">
+            <input type="text" placeholder="Vaše meno" required>
+            <input type="email" placeholder="Váš email" required>
+            <textarea placeholder="Správa" rows="4" required></textarea>
+            <button type="submit" class="btn">Odoslať správu</button>
+        </form>
+    </div>
+</section>
+
+<footer class="footer">
+    <p>&copy; 2026 T-MONT | Všetky práva vyhradené</p>
+    <p style="margin-top: 0.8rem;">
+        <a href="gdpr.html" style="color: #8ba0ae; text-decoration: none; margin: 0 0.5rem;">Ochrana údajov</a>
+        |
+        <a href="cookies.html" style="color: #8ba0ae; text-decoration: none; margin: 0 0.5rem;">Cookies</a>
+    </p>
+    <p style="margin-top: 0.8rem;">
+        <a href="https://www.facebook.com/people/T-monteu-In%C5%A1tal%C3%A1cie-syst%C3%A9my-rie%C5%A1enia-pre-Va%C5%A1e-b%C3%BDvanie/100062920554248/" target="_blank" style="color: #8ba0ae; text-decoration: none; margin: 0 0.5rem;">
+            <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' fill='%238ba0ae' viewBox='0 0 24 24' width='16' height='16'%3E%3Cpath d='M22 12c0-5.52-4.48-10-10-10S2 6.48 2 12c0 4.84 3.44 8.87 8 9.8V15H8v-3h2V9.5C10 7.57 11.57 6 13.5 6H16v3h-2c-.55 0-1 .45-1 1v2h3v3h-3v6.95c5.05-.5 9-4.76 9-9.95z'/%3E%3C/svg%3E" alt="" class="icon-small"> Facebook
+        </a>
+        <a href="mailto:t-mont@t-mont.eu" style="color: #8ba0ae; text-decoration: none; margin: 0 0.5rem;">
+            <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' fill='%238ba0ae' viewBox='0 0 24 24' width='16' height='16'%3E%3Cpath d='M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z'/%3E%3C/svg%3E" alt="" class="icon-small"> Email
+        </a>
+        <a href="tel:+421948424200" style="color: #8ba0ae; text-decoration: none; margin: 0 0.5rem;">
+            <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' fill='%238ba0ae' viewBox='0 0 24 24' width='16' height='16'%3E%3Cpath d='M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z'/%3E%3C/svg%3E" alt="" class="icon-small"> Telefón
+        </a>
+    </p>
+</footer>
+
+<!-- VISSZA A TETEJÉRE GOMB -->
+<button id="backToTop" class="back-to-top" title="Na začiatok">⬆️</button>
+
+<script src="main.js"></script>
+</body>
+</html>
